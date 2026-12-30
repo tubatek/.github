@@ -17,7 +17,7 @@ TubaTek aims to make enterprise resource planning more accessible, adaptable, an
 **[TubaTek MFE](https://github.com/tubatek/mfe)** — A browser micro frontend runtime with independent releases, composable workspaces and a testing SDK. Supports TypeScript, Vanilla, Vue, React, Angular and Custom Elements. Licensed under Apache-2.0.
 
 - [MFE v1.0.0 release](https://github.com/tubatek/mfe/releases/tag/v1.0.0)
-- [Quickstart / Bắt đầu](https://github.com/tubatek/mfe/blob/main/docs/quickstart.md)
+- [Quickstart](https://github.com/tubatek/mfe/blob/main/docs/quickstart.md)
 
 ## Areas of focus
 
