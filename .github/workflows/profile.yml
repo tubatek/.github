@@ -1,0 +1,20 @@
+name: Profile CI
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  profile:
+    name: Profile checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Lint
+        run: python3 .github/profile_ci.py lint
+      - name: Test
+        run: python3 .github/profile_ci.py test
+      - name: Build
+        run: python3 .github/profile_ci.py build
