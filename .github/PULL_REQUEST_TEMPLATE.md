@@ -1,3 +1,5 @@
+<!-- For suspected vulnerabilities, use the affected repository’s security policy before opening a public PR. -->
+
 ## Summary
 <!-- Describe what changed and why. -->
 
