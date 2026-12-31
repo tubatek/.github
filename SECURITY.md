@@ -1,6 +1,6 @@
 # Security reporting
 
-Please report vulnerabilities privately.
+For vulnerabilities in this repository, [Report a vulnerability privately](https://github.com/tubatek/.github/security/advisories/new). For other projects, follow the steps below.
 
 - Check the affected repository's own security policy first; supported versions and specific instructions may differ.
 - On a public repository, use its Security tab > Advisories > Report a vulnerability when private vulnerability reporting is available. Alternatively, use a repository maintainer's existing private contact channel.

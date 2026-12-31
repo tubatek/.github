@@ -6,6 +6,8 @@ labels: ""
 assignees: ""
 ---
 
+Suspected vulnerability? Follow the [private reporting guide](https://github.com/tubatek/.github/blob/main/SECURITY.md) before sharing details.
+
 ## Question
 
 ## What I tried
