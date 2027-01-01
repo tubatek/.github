@@ -1,5 +1,5 @@
 name: Discussion helper
-run-name: ${{ github.event.discussion.number && format('Discussion #{0}', github.event.discussion.number) || 'Read-only verification' }}
+run-name: ${{ github.event.discussion.number && format('Discussion {0}', github.event.discussion.number) || 'Read-only verification' }}
 on:
   discussion:
     types: [created]
